@@ -1,0 +1,141 @@
+{
+  "ambientPad": {
+    "file": "ambient_pad.wav",
+    "gainDb": -25.5
+  },
+  "voiceoverGainDb": 0.0,
+  "cues": [
+    {
+      "time": 3.25,
+      "file": "dossier_close.wav",
+      "gainDb": -14.5,
+      "note": "Julian closes dossier to hide how smart he is"
+    },
+    {
+      "time": 4.25,
+      "file": "chess_place.wav",
+      "gainDb": -13.5,
+      "note": "Places humble wooden Pawn forward while tucking Golden King"
+    },
+    {
+      "time": 5.7,
+      "file": "whoosh_noir.wav",
+      "gainDb": -16.0,
+      "note": "Cut to Shot 2 elevated hierarchy"
+    },
+    {
+      "time": 8.95,
+      "file": "shield_drop.wav",
+      "gainDb": -14.5,
+      "note": "'someone they think is below them' Victor's defensive shield drops"
+    },
+    {
+      "time": 10.9,
+      "file": "whoosh_noir.wav",
+      "gainDb": -16.5,
+      "note": "Cut to Shot 3A Julian's unassuming act"
+    },
+    {
+      "time": 15.85,
+      "file": "whoosh_noir.wav",
+      "gainDb": -15.5,
+      "note": "Whip-truck right to Victor"
+    },
+    {
+      "time": 18.65,
+      "file": "arrogance_swell.wav",
+      "gainDb": -13.5,
+      "note": "'arrogance.' crimson-gold ego crown ignites"
+    },
+    {
+      "time": 21.25,
+      "file": "xray_lock.wav",
+      "gainDb": -16.0,
+      "note": "'underestimate you' LOW THREAT tag"
+    },
+    {
+      "time": 25.35,
+      "file": "lock_unclick.wav",
+      "gainDb": -14.0,
+      "note": "'Their guard drops' confidential folder unlocks open"
+    },
+    {
+      "time": 26.85,
+      "file": "whoosh_noir.wav",
+      "gainDb": -16.0,
+      "note": "Cut to Shot 5 forensic X-ray scan"
+    },
+    {
+      "time": 30.85,
+      "file": "xray_lock.wav",
+      "gainDb": -14.5,
+      "note": "'Their real intentions' X-ray node 1"
+    },
+    {
+      "time": 32.9,
+      "file": "xray_lock.wav",
+      "gainDb": -14.5,
+      "note": "'Their insecurities' X-ray node 2"
+    },
+    {
+      "time": 34.65,
+      "file": "xray_lock.wav",
+      "gainDb": -14.5,
+      "note": "'The weaknesses they're trying to cover' X-ray node 3"
+    },
+    {
+      "time": 39.95,
+      "file": "whoosh_noir.wav",
+      "gainDb": -15.5,
+      "note": "Truck left to Julian quietly watching"
+    },
+    {
+      "time": 41.75,
+      "file": "pen_stroke.wav",
+      "gainDb": -13.5,
+      "note": "'Quietly learning everything' fountain pen maps blueprint"
+    },
+    {
+      "time": 44.3,
+      "file": "king_reveal.wav",
+      "gainDb": -14.0,
+      "note": "'power of being underestimated' towering Golden King shadow"
+    },
+    {
+      "time": 49.6,
+      "file": "xray_lock.wav",
+      "gainDb": -16.0,
+      "note": "'how they think' stream 1"
+    },
+    {
+      "time": 51.05,
+      "file": "xray_lock.wav",
+      "gainDb": -16.0,
+      "note": "'what they want' stream 2"
+    },
+    {
+      "time": 52.1,
+      "file": "xray_lock.wav",
+      "gainDb": -16.0,
+      "note": "'what they're hiding' stream 3"
+    },
+    {
+      "time": 53.55,
+      "file": "whoosh_noir.wav",
+      "gainDb": -16.5,
+      "note": "Wide boardroom contrast Shot 8"
+    },
+    {
+      "time": 59.45,
+      "file": "king_reveal.wav",
+      "gainDb": -15.0,
+      "note": "'knows exactly how much to show' Golden King in lapel"
+    },
+    {
+      "time": 61.85,
+      "file": "chess_place.wav",
+      "gainDb": -14.0,
+      "note": "Final thesis lock on 'show.'"
+    }
+  ]
+}

@@ -1,0 +1,1910 @@
+{
+  "duration": 62.9566,
+  "fps": 30,
+  "totalFrames": 1889,
+  "wordCount": 150,
+  "phraseCount": 57,
+  "words": [
+    {
+      "word": "One",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "of",
+      "start": 0.36,
+      "end": 0.48
+    },
+    {
+      "word": "the",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "word": "smartest",
+      "start": 0.6,
+      "end": 1.04
+    },
+    {
+      "word": "moves",
+      "start": 1.04,
+      "end": 1.46
+    },
+    {
+      "word": "in",
+      "start": 1.46,
+      "end": 1.8
+    },
+    {
+      "word": "psychology",
+      "start": 1.8,
+      "end": 2.3
+    },
+    {
+      "word": "is",
+      "start": 2.3,
+      "end": 3.06
+    },
+    {
+      "word": "knowing",
+      "start": 3.06,
+      "end": 3.36
+    },
+    {
+      "word": "when",
+      "start": 3.36,
+      "end": 3.66
+    },
+    {
+      "word": "to",
+      "start": 3.66,
+      "end": 3.8
+    },
+    {
+      "word": "hide",
+      "start": 3.8,
+      "end": 4.08
+    },
+    {
+      "word": "how",
+      "start": 4.08,
+      "end": 4.36
+    },
+    {
+      "word": "smart",
+      "start": 4.36,
+      "end": 4.76
+    },
+    {
+      "word": "you",
+      "start": 4.76,
+      "end": 5.04
+    },
+    {
+      "word": "are,",
+      "start": 5.04,
+      "end": 5.7
+    },
+    {
+      "word": "because",
+      "start": 5.78,
+      "end": 6.24
+    },
+    {
+      "word": "people",
+      "start": 6.24,
+      "end": 6.6
+    },
+    {
+      "word": "don't",
+      "start": 6.6,
+      "end": 6.92
+    },
+    {
+      "word": "protect",
+      "start": 6.92,
+      "end": 7.26
+    },
+    {
+      "word": "themselves",
+      "start": 7.26,
+      "end": 7.76
+    },
+    {
+      "word": "around",
+      "start": 7.76,
+      "end": 8.16
+    },
+    {
+      "word": "someone",
+      "start": 8.16,
+      "end": 8.6
+    },
+    {
+      "word": "they",
+      "start": 8.6,
+      "end": 8.86
+    },
+    {
+      "word": "think",
+      "start": 8.86,
+      "end": 9.14
+    },
+    {
+      "word": "is",
+      "start": 9.14,
+      "end": 9.7
+    },
+    {
+      "word": "below",
+      "start": 9.7,
+      "end": 10.06
+    },
+    {
+      "word": "them.",
+      "start": 10.06,
+      "end": 10.44
+    },
+    {
+      "word": "When",
+      "start": 11.14,
+      "end": 11.28
+    },
+    {
+      "word": "you",
+      "start": 11.28,
+      "end": 11.42
+    },
+    {
+      "word": "look",
+      "start": 11.42,
+      "end": 11.6
+    },
+    {
+      "word": "less",
+      "start": 11.6,
+      "end": 11.84
+    },
+    {
+      "word": "informed,",
+      "start": 11.84,
+      "end": 12.44
+    },
+    {
+      "word": "less",
+      "start": 12.8,
+      "end": 12.98
+    },
+    {
+      "word": "capable,",
+      "start": 12.98,
+      "end": 13.44
+    },
+    {
+      "word": "like",
+      "start": 13.84,
+      "end": 13.96
+    },
+    {
+      "word": "you",
+      "start": 13.96,
+      "end": 14.14
+    },
+    {
+      "word": "don't",
+      "start": 14.14,
+      "end": 14.28
+    },
+    {
+      "word": "even",
+      "start": 14.28,
+      "end": 14.52
+    },
+    {
+      "word": "know",
+      "start": 14.52,
+      "end": 14.74
+    },
+    {
+      "word": "what's",
+      "start": 14.74,
+      "end": 15.02
+    },
+    {
+      "word": "going",
+      "start": 15.02,
+      "end": 15.26
+    },
+    {
+      "word": "on,",
+      "start": 15.26,
+      "end": 15.66
+    },
+    {
+      "word": "you",
+      "start": 15.92,
+      "end": 16.04
+    },
+    {
+      "word": "wake",
+      "start": 16.04,
+      "end": 16.22
+    },
+    {
+      "word": "up",
+      "start": 16.22,
+      "end": 16.4
+    },
+    {
+      "word": "something",
+      "start": 16.4,
+      "end": 16.76
+    },
+    {
+      "word": "dangerous",
+      "start": 16.76,
+      "end": 17.34
+    },
+    {
+      "word": "in",
+      "start": 17.34,
+      "end": 17.64
+    },
+    {
+      "word": "them.",
+      "start": 17.64,
+      "end": 17.92
+    },
+    {
+      "word": "Arrogance.",
+      "start": 18.7,
+      "end": 19.12
+    },
+    {
+      "word": "And",
+      "start": 19.8,
+      "end": 20.08
+    },
+    {
+      "word": "arrogance",
+      "start": 20.08,
+      "end": 20.5
+    },
+    {
+      "word": "makes",
+      "start": 20.5,
+      "end": 20.84
+    },
+    {
+      "word": "people",
+      "start": 20.84,
+      "end": 21.28
+    },
+    {
+      "word": "underestimate",
+      "start": 21.28,
+      "end": 21.88
+    },
+    {
+      "word": "you.",
+      "start": 21.88,
+      "end": 22.44
+    },
+    {
+      "word": "They",
+      "start": 22.96,
+      "end": 23.24
+    },
+    {
+      "word": "get",
+      "start": 23.24,
+      "end": 23.44
+    },
+    {
+      "word": "more",
+      "start": 23.44,
+      "end": 23.7
+    },
+    {
+      "word": "confident,",
+      "start": 23.7,
+      "end": 24.4
+    },
+    {
+      "word": "their",
+      "start": 24.94,
+      "end": 25.3
+    },
+    {
+      "word": "guard",
+      "start": 25.3,
+      "end": 25.66
+    },
+    {
+      "word": "drops,",
+      "start": 25.66,
+      "end": 26.2
+    },
+    {
+      "word": "and",
+      "start": 26.98,
+      "end": 27.06
+    },
+    {
+      "word": "they",
+      "start": 27.06,
+      "end": 27.22
+    },
+    {
+      "word": "start",
+      "start": 27.22,
+      "end": 27.48
+    },
+    {
+      "word": "showing",
+      "start": 27.48,
+      "end": 27.86
+    },
+    {
+      "word": "you",
+      "start": 27.86,
+      "end": 28.12
+    },
+    {
+      "word": "things",
+      "start": 28.12,
+      "end": 28.44
+    },
+    {
+      "word": "they'd",
+      "start": 28.44,
+      "end": 29.0
+    },
+    {
+      "word": "normally",
+      "start": 29.0,
+      "end": 29.34
+    },
+    {
+      "word": "hide.",
+      "start": 29.34,
+      "end": 29.86
+    },
+    {
+      "word": "Their",
+      "start": 30.58,
+      "end": 30.9
+    },
+    {
+      "word": "real",
+      "start": 30.9,
+      "end": 31.2
+    },
+    {
+      "word": "intentions.",
+      "start": 31.2,
+      "end": 31.9
+    },
+    {
+      "word": "Their",
+      "start": 32.8,
+      "end": 32.92
+    },
+    {
+      "word": "insecurities.",
+      "start": 32.92,
+      "end": 33.8
+    },
+    {
+      "word": "The",
+      "start": 34.54,
+      "end": 34.66
+    },
+    {
+      "word": "weaknesses",
+      "start": 34.66,
+      "end": 35.12
+    },
+    {
+      "word": "they're",
+      "start": 35.12,
+      "end": 35.72
+    },
+    {
+      "word": "trying",
+      "start": 35.72,
+      "end": 35.96
+    },
+    {
+      "word": "to",
+      "start": 35.96,
+      "end": 36.2
+    },
+    {
+      "word": "cover.",
+      "start": 36.2,
+      "end": 36.56
+    },
+    {
+      "word": "While",
+      "start": 37.28,
+      "end": 37.48
+    },
+    {
+      "word": "they're",
+      "start": 37.48,
+      "end": 37.76
+    },
+    {
+      "word": "busy",
+      "start": 37.76,
+      "end": 38.06
+    },
+    {
+      "word": "believing",
+      "start": 38.06,
+      "end": 38.5
+    },
+    {
+      "word": "they're",
+      "start": 38.5,
+      "end": 38.92
+    },
+    {
+      "word": "in",
+      "start": 38.92,
+      "end": 39.06
+    },
+    {
+      "word": "control,",
+      "start": 39.06,
+      "end": 39.58
+    },
+    {
+      "word": "you're",
+      "start": 40.0,
+      "end": 40.18
+    },
+    {
+      "word": "just",
+      "start": 40.18,
+      "end": 40.38
+    },
+    {
+      "word": "watching.",
+      "start": 40.38,
+      "end": 40.92
+    },
+    {
+      "word": "Quietly",
+      "start": 41.68,
+      "end": 42.1
+    },
+    {
+      "word": "learning",
+      "start": 42.1,
+      "end": 42.36
+    },
+    {
+      "word": "everything.",
+      "start": 42.36,
+      "end": 43.04
+    },
+    {
+      "word": "That's",
+      "start": 43.88,
+      "end": 44.24
+    },
+    {
+      "word": "the",
+      "start": 44.24,
+      "end": 44.36
+    },
+    {
+      "word": "power",
+      "start": 44.36,
+      "end": 44.72
+    },
+    {
+      "word": "of",
+      "start": 44.72,
+      "end": 44.98
+    },
+    {
+      "word": "being",
+      "start": 44.98,
+      "end": 45.24
+    },
+    {
+      "word": "underestimated.",
+      "start": 45.24,
+      "end": 46.04
+    },
+    {
+      "word": "You",
+      "start": 46.94,
+      "end": 47.2
+    },
+    {
+      "word": "let",
+      "start": 47.2,
+      "end": 47.36
+    },
+    {
+      "word": "them",
+      "start": 47.36,
+      "end": 47.56
+    },
+    {
+      "word": "think",
+      "start": 47.56,
+      "end": 47.8
+    },
+    {
+      "word": "they",
+      "start": 47.8,
+      "end": 48.0
+    },
+    {
+      "word": "have",
+      "start": 48.0,
+      "end": 48.24
+    },
+    {
+      "word": "the",
+      "start": 48.24,
+      "end": 48.42
+    },
+    {
+      "word": "power",
+      "start": 48.42,
+      "end": 48.84
+    },
+    {
+      "word": "while",
+      "start": 48.84,
+      "end": 49.22
+    },
+    {
+      "word": "you",
+      "start": 49.22,
+      "end": 49.58
+    },
+    {
+      "word": "understand",
+      "start": 49.58,
+      "end": 49.92
+    },
+    {
+      "word": "how",
+      "start": 49.92,
+      "end": 50.18
+    },
+    {
+      "word": "they",
+      "start": 50.18,
+      "end": 50.4
+    },
+    {
+      "word": "think,",
+      "start": 50.4,
+      "end": 50.74
+    },
+    {
+      "word": "what",
+      "start": 51.0,
+      "end": 51.12
+    },
+    {
+      "word": "they",
+      "start": 51.12,
+      "end": 51.28
+    },
+    {
+      "word": "want,",
+      "start": 51.28,
+      "end": 51.62
+    },
+    {
+      "word": "and",
+      "start": 52.0,
+      "end": 52.08
+    },
+    {
+      "word": "what",
+      "start": 52.08,
+      "end": 52.24
+    },
+    {
+      "word": "they're",
+      "start": 52.24,
+      "end": 52.52
+    },
+    {
+      "word": "hiding.",
+      "start": 52.52,
+      "end": 52.86
+    },
+    {
+      "word": "Because",
+      "start": 53.74,
+      "end": 54.02
+    },
+    {
+      "word": "sometimes,",
+      "start": 54.02,
+      "end": 54.56
+    },
+    {
+      "word": "the",
+      "start": 54.84,
+      "end": 55.0
+    },
+    {
+      "word": "smartest",
+      "start": 55.0,
+      "end": 55.42
+    },
+    {
+      "word": "person",
+      "start": 55.42,
+      "end": 55.78
+    },
+    {
+      "word": "in",
+      "start": 55.78,
+      "end": 56.08
+    },
+    {
+      "word": "the",
+      "start": 56.08,
+      "end": 56.22
+    },
+    {
+      "word": "room",
+      "start": 56.22,
+      "end": 56.52
+    },
+    {
+      "word": "isn't",
+      "start": 56.52,
+      "end": 57.08
+    },
+    {
+      "word": "the",
+      "start": 57.08,
+      "end": 57.16
+    },
+    {
+      "word": "one",
+      "start": 57.16,
+      "end": 57.36
+    },
+    {
+      "word": "proving",
+      "start": 57.36,
+      "end": 57.68
+    },
+    {
+      "word": "how",
+      "start": 57.68,
+      "end": 58.0
+    },
+    {
+      "word": "much",
+      "start": 58.0,
+      "end": 58.22
+    },
+    {
+      "word": "they",
+      "start": 58.22,
+      "end": 58.48
+    },
+    {
+      "word": "know.",
+      "start": 58.48,
+      "end": 58.8
+    },
+    {
+      "word": "It's",
+      "start": 59.48,
+      "end": 59.72
+    },
+    {
+      "word": "the",
+      "start": 59.72,
+      "end": 59.86
+    },
+    {
+      "word": "one",
+      "start": 59.86,
+      "end": 60.02
+    },
+    {
+      "word": "who",
+      "start": 60.02,
+      "end": 60.24
+    },
+    {
+      "word": "knows",
+      "start": 60.24,
+      "end": 60.52
+    },
+    {
+      "word": "exactly",
+      "start": 60.52,
+      "end": 61.06
+    },
+    {
+      "word": "how",
+      "start": 61.06,
+      "end": 61.48
+    },
+    {
+      "word": "much",
+      "start": 61.48,
+      "end": 61.66
+    },
+    {
+      "word": "to",
+      "start": 61.66,
+      "end": 61.92
+    },
+    {
+      "word": "show.",
+      "start": 61.92,
+      "end": 62.26
+    }
+  ],
+  "phrases": [
+    {
+      "start": 0.0,
+      "end": 0.6,
+      "text": "One of the",
+      "words": [
+        {
+          "word": "One",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "of",
+          "start": 0.36,
+          "end": 0.48
+        },
+        {
+          "word": "the",
+          "start": 0.48,
+          "end": 0.6
+        }
+      ]
+    },
+    {
+      "start": 0.6,
+      "end": 1.8,
+      "text": "smartest moves in",
+      "words": [
+        {
+          "word": "smartest",
+          "start": 0.6,
+          "end": 1.04
+        },
+        {
+          "word": "moves",
+          "start": 1.04,
+          "end": 1.46
+        },
+        {
+          "word": "in",
+          "start": 1.46,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "start": 1.8,
+      "end": 3.36,
+      "text": "psychology is knowing",
+      "words": [
+        {
+          "word": "psychology",
+          "start": 1.8,
+          "end": 2.3
+        },
+        {
+          "word": "is",
+          "start": 2.3,
+          "end": 3.06
+        },
+        {
+          "word": "knowing",
+          "start": 3.06,
+          "end": 3.36
+        }
+      ]
+    },
+    {
+      "start": 3.36,
+      "end": 4.08,
+      "text": "when to hide",
+      "words": [
+        {
+          "word": "when",
+          "start": 3.36,
+          "end": 3.66
+        },
+        {
+          "word": "to",
+          "start": 3.66,
+          "end": 3.8
+        },
+        {
+          "word": "hide",
+          "start": 3.8,
+          "end": 4.08
+        }
+      ]
+    },
+    {
+      "start": 4.08,
+      "end": 5.04,
+      "text": "how smart you",
+      "words": [
+        {
+          "word": "how",
+          "start": 4.08,
+          "end": 4.36
+        },
+        {
+          "word": "smart",
+          "start": 4.36,
+          "end": 4.76
+        },
+        {
+          "word": "you",
+          "start": 4.76,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "start": 5.04,
+      "end": 6.6,
+      "text": "are, because people",
+      "words": [
+        {
+          "word": "are,",
+          "start": 5.04,
+          "end": 5.7
+        },
+        {
+          "word": "because",
+          "start": 5.78,
+          "end": 6.24
+        },
+        {
+          "word": "people",
+          "start": 6.24,
+          "end": 6.6
+        }
+      ]
+    },
+    {
+      "start": 6.6,
+      "end": 7.76,
+      "text": "don't protect themselves",
+      "words": [
+        {
+          "word": "don't",
+          "start": 6.6,
+          "end": 6.92
+        },
+        {
+          "word": "protect",
+          "start": 6.92,
+          "end": 7.26
+        },
+        {
+          "word": "themselves",
+          "start": 7.26,
+          "end": 7.76
+        }
+      ]
+    },
+    {
+      "start": 7.76,
+      "end": 8.86,
+      "text": "around someone they",
+      "words": [
+        {
+          "word": "around",
+          "start": 7.76,
+          "end": 8.16
+        },
+        {
+          "word": "someone",
+          "start": 8.16,
+          "end": 8.6
+        },
+        {
+          "word": "they",
+          "start": 8.6,
+          "end": 8.86
+        }
+      ]
+    },
+    {
+      "start": 8.86,
+      "end": 10.06,
+      "text": "think is below",
+      "words": [
+        {
+          "word": "think",
+          "start": 8.86,
+          "end": 9.14
+        },
+        {
+          "word": "is",
+          "start": 9.14,
+          "end": 9.7
+        },
+        {
+          "word": "below",
+          "start": 9.7,
+          "end": 10.06
+        }
+      ]
+    },
+    {
+      "start": 10.06,
+      "end": 10.44,
+      "text": "them.",
+      "words": [
+        {
+          "word": "them.",
+          "start": 10.06,
+          "end": 10.44
+        }
+      ]
+    },
+    {
+      "start": 11.14,
+      "end": 11.6,
+      "text": "When you look",
+      "words": [
+        {
+          "word": "When",
+          "start": 11.14,
+          "end": 11.28
+        },
+        {
+          "word": "you",
+          "start": 11.28,
+          "end": 11.42
+        },
+        {
+          "word": "look",
+          "start": 11.42,
+          "end": 11.6
+        }
+      ]
+    },
+    {
+      "start": 11.6,
+      "end": 12.44,
+      "text": "less informed,",
+      "words": [
+        {
+          "word": "less",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "word": "informed,",
+          "start": 11.84,
+          "end": 12.44
+        }
+      ]
+    },
+    {
+      "start": 12.8,
+      "end": 13.44,
+      "text": "less capable,",
+      "words": [
+        {
+          "word": "less",
+          "start": 12.8,
+          "end": 12.98
+        },
+        {
+          "word": "capable,",
+          "start": 12.98,
+          "end": 13.44
+        }
+      ]
+    },
+    {
+      "start": 13.84,
+      "end": 14.28,
+      "text": "like you don't",
+      "words": [
+        {
+          "word": "like",
+          "start": 13.84,
+          "end": 13.96
+        },
+        {
+          "word": "you",
+          "start": 13.96,
+          "end": 14.14
+        },
+        {
+          "word": "don't",
+          "start": 14.14,
+          "end": 14.28
+        }
+      ]
+    },
+    {
+      "start": 14.28,
+      "end": 15.02,
+      "text": "even know what's",
+      "words": [
+        {
+          "word": "even",
+          "start": 14.28,
+          "end": 14.52
+        },
+        {
+          "word": "know",
+          "start": 14.52,
+          "end": 14.74
+        },
+        {
+          "word": "what's",
+          "start": 14.74,
+          "end": 15.02
+        }
+      ]
+    },
+    {
+      "start": 15.02,
+      "end": 15.66,
+      "text": "going on,",
+      "words": [
+        {
+          "word": "going",
+          "start": 15.02,
+          "end": 15.26
+        },
+        {
+          "word": "on,",
+          "start": 15.26,
+          "end": 15.66
+        }
+      ]
+    },
+    {
+      "start": 15.92,
+      "end": 16.4,
+      "text": "you wake up",
+      "words": [
+        {
+          "word": "you",
+          "start": 15.92,
+          "end": 16.04
+        },
+        {
+          "word": "wake",
+          "start": 16.04,
+          "end": 16.22
+        },
+        {
+          "word": "up",
+          "start": 16.22,
+          "end": 16.4
+        }
+      ]
+    },
+    {
+      "start": 16.4,
+      "end": 17.64,
+      "text": "something dangerous in",
+      "words": [
+        {
+          "word": "something",
+          "start": 16.4,
+          "end": 16.76
+        },
+        {
+          "word": "dangerous",
+          "start": 16.76,
+          "end": 17.34
+        },
+        {
+          "word": "in",
+          "start": 17.34,
+          "end": 17.64
+        }
+      ]
+    },
+    {
+      "start": 17.64,
+      "end": 17.92,
+      "text": "them.",
+      "words": [
+        {
+          "word": "them.",
+          "start": 17.64,
+          "end": 17.92
+        }
+      ]
+    },
+    {
+      "start": 18.7,
+      "end": 19.12,
+      "text": "Arrogance.",
+      "words": [
+        {
+          "word": "Arrogance.",
+          "start": 18.7,
+          "end": 19.12
+        }
+      ]
+    },
+    {
+      "start": 19.8,
+      "end": 20.84,
+      "text": "And arrogance makes",
+      "words": [
+        {
+          "word": "And",
+          "start": 19.8,
+          "end": 20.08
+        },
+        {
+          "word": "arrogance",
+          "start": 20.08,
+          "end": 20.5
+        },
+        {
+          "word": "makes",
+          "start": 20.5,
+          "end": 20.84
+        }
+      ]
+    },
+    {
+      "start": 20.84,
+      "end": 22.44,
+      "text": "people underestimate you.",
+      "words": [
+        {
+          "word": "people",
+          "start": 20.84,
+          "end": 21.28
+        },
+        {
+          "word": "underestimate",
+          "start": 21.28,
+          "end": 21.88
+        },
+        {
+          "word": "you.",
+          "start": 21.88,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "start": 22.96,
+      "end": 23.7,
+      "text": "They get more",
+      "words": [
+        {
+          "word": "They",
+          "start": 22.96,
+          "end": 23.24
+        },
+        {
+          "word": "get",
+          "start": 23.24,
+          "end": 23.44
+        },
+        {
+          "word": "more",
+          "start": 23.44,
+          "end": 23.7
+        }
+      ]
+    },
+    {
+      "start": 23.7,
+      "end": 24.4,
+      "text": "confident,",
+      "words": [
+        {
+          "word": "confident,",
+          "start": 23.7,
+          "end": 24.4
+        }
+      ]
+    },
+    {
+      "start": 24.94,
+      "end": 26.2,
+      "text": "their guard drops,",
+      "words": [
+        {
+          "word": "their",
+          "start": 24.94,
+          "end": 25.3
+        },
+        {
+          "word": "guard",
+          "start": 25.3,
+          "end": 25.66
+        },
+        {
+          "word": "drops,",
+          "start": 25.66,
+          "end": 26.2
+        }
+      ]
+    },
+    {
+      "start": 26.98,
+      "end": 27.48,
+      "text": "and they start",
+      "words": [
+        {
+          "word": "and",
+          "start": 26.98,
+          "end": 27.06
+        },
+        {
+          "word": "they",
+          "start": 27.06,
+          "end": 27.22
+        },
+        {
+          "word": "start",
+          "start": 27.22,
+          "end": 27.48
+        }
+      ]
+    },
+    {
+      "start": 27.48,
+      "end": 28.44,
+      "text": "showing you things",
+      "words": [
+        {
+          "word": "showing",
+          "start": 27.48,
+          "end": 27.86
+        },
+        {
+          "word": "you",
+          "start": 27.86,
+          "end": 28.12
+        },
+        {
+          "word": "things",
+          "start": 28.12,
+          "end": 28.44
+        }
+      ]
+    },
+    {
+      "start": 28.44,
+      "end": 29.86,
+      "text": "they'd normally hide.",
+      "words": [
+        {
+          "word": "they'd",
+          "start": 28.44,
+          "end": 29.0
+        },
+        {
+          "word": "normally",
+          "start": 29.0,
+          "end": 29.34
+        },
+        {
+          "word": "hide.",
+          "start": 29.34,
+          "end": 29.86
+        }
+      ]
+    },
+    {
+      "start": 30.58,
+      "end": 31.9,
+      "text": "Their real intentions.",
+      "words": [
+        {
+          "word": "Their",
+          "start": 30.58,
+          "end": 30.9
+        },
+        {
+          "word": "real",
+          "start": 30.9,
+          "end": 31.2
+        },
+        {
+          "word": "intentions.",
+          "start": 31.2,
+          "end": 31.9
+        }
+      ]
+    },
+    {
+      "start": 32.8,
+      "end": 33.8,
+      "text": "Their insecurities.",
+      "words": [
+        {
+          "word": "Their",
+          "start": 32.8,
+          "end": 32.92
+        },
+        {
+          "word": "insecurities.",
+          "start": 32.92,
+          "end": 33.8
+        }
+      ]
+    },
+    {
+      "start": 34.54,
+      "end": 35.72,
+      "text": "The weaknesses they're",
+      "words": [
+        {
+          "word": "The",
+          "start": 34.54,
+          "end": 34.66
+        },
+        {
+          "word": "weaknesses",
+          "start": 34.66,
+          "end": 35.12
+        },
+        {
+          "word": "they're",
+          "start": 35.12,
+          "end": 35.72
+        }
+      ]
+    },
+    {
+      "start": 35.72,
+      "end": 36.56,
+      "text": "trying to cover.",
+      "words": [
+        {
+          "word": "trying",
+          "start": 35.72,
+          "end": 35.96
+        },
+        {
+          "word": "to",
+          "start": 35.96,
+          "end": 36.2
+        },
+        {
+          "word": "cover.",
+          "start": 36.2,
+          "end": 36.56
+        }
+      ]
+    },
+    {
+      "start": 37.28,
+      "end": 38.06,
+      "text": "While they're busy",
+      "words": [
+        {
+          "word": "While",
+          "start": 37.28,
+          "end": 37.48
+        },
+        {
+          "word": "they're",
+          "start": 37.48,
+          "end": 37.76
+        },
+        {
+          "word": "busy",
+          "start": 37.76,
+          "end": 38.06
+        }
+      ]
+    },
+    {
+      "start": 38.06,
+      "end": 39.06,
+      "text": "believing they're in",
+      "words": [
+        {
+          "word": "believing",
+          "start": 38.06,
+          "end": 38.5
+        },
+        {
+          "word": "they're",
+          "start": 38.5,
+          "end": 38.92
+        },
+        {
+          "word": "in",
+          "start": 38.92,
+          "end": 39.06
+        }
+      ]
+    },
+    {
+      "start": 39.06,
+      "end": 39.58,
+      "text": "control,",
+      "words": [
+        {
+          "word": "control,",
+          "start": 39.06,
+          "end": 39.58
+        }
+      ]
+    },
+    {
+      "start": 40.0,
+      "end": 40.92,
+      "text": "you're just watching.",
+      "words": [
+        {
+          "word": "you're",
+          "start": 40.0,
+          "end": 40.18
+        },
+        {
+          "word": "just",
+          "start": 40.18,
+          "end": 40.38
+        },
+        {
+          "word": "watching.",
+          "start": 40.38,
+          "end": 40.92
+        }
+      ]
+    },
+    {
+      "start": 41.68,
+      "end": 43.04,
+      "text": "Quietly learning everything.",
+      "words": [
+        {
+          "word": "Quietly",
+          "start": 41.68,
+          "end": 42.1
+        },
+        {
+          "word": "learning",
+          "start": 42.1,
+          "end": 42.36
+        },
+        {
+          "word": "everything.",
+          "start": 42.36,
+          "end": 43.04
+        }
+      ]
+    },
+    {
+      "start": 43.88,
+      "end": 44.72,
+      "text": "That's the power",
+      "words": [
+        {
+          "word": "That's",
+          "start": 43.88,
+          "end": 44.24
+        },
+        {
+          "word": "the",
+          "start": 44.24,
+          "end": 44.36
+        },
+        {
+          "word": "power",
+          "start": 44.36,
+          "end": 44.72
+        }
+      ]
+    },
+    {
+      "start": 44.72,
+      "end": 46.04,
+      "text": "of being underestimated.",
+      "words": [
+        {
+          "word": "of",
+          "start": 44.72,
+          "end": 44.98
+        },
+        {
+          "word": "being",
+          "start": 44.98,
+          "end": 45.24
+        },
+        {
+          "word": "underestimated.",
+          "start": 45.24,
+          "end": 46.04
+        }
+      ]
+    },
+    {
+      "start": 46.94,
+      "end": 47.56,
+      "text": "You let them",
+      "words": [
+        {
+          "word": "You",
+          "start": 46.94,
+          "end": 47.2
+        },
+        {
+          "word": "let",
+          "start": 47.2,
+          "end": 47.36
+        },
+        {
+          "word": "them",
+          "start": 47.36,
+          "end": 47.56
+        }
+      ]
+    },
+    {
+      "start": 47.56,
+      "end": 48.24,
+      "text": "think they have",
+      "words": [
+        {
+          "word": "think",
+          "start": 47.56,
+          "end": 47.8
+        },
+        {
+          "word": "they",
+          "start": 47.8,
+          "end": 48.0
+        },
+        {
+          "word": "have",
+          "start": 48.0,
+          "end": 48.24
+        }
+      ]
+    },
+    {
+      "start": 48.24,
+      "end": 49.22,
+      "text": "the power while",
+      "words": [
+        {
+          "word": "the",
+          "start": 48.24,
+          "end": 48.42
+        },
+        {
+          "word": "power",
+          "start": 48.42,
+          "end": 48.84
+        },
+        {
+          "word": "while",
+          "start": 48.84,
+          "end": 49.22
+        }
+      ]
+    },
+    {
+      "start": 49.22,
+      "end": 50.18,
+      "text": "you understand how",
+      "words": [
+        {
+          "word": "you",
+          "start": 49.22,
+          "end": 49.58
+        },
+        {
+          "word": "understand",
+          "start": 49.58,
+          "end": 49.92
+        },
+        {
+          "word": "how",
+          "start": 49.92,
+          "end": 50.18
+        }
+      ]
+    },
+    {
+      "start": 50.18,
+      "end": 50.74,
+      "text": "they think,",
+      "words": [
+        {
+          "word": "they",
+          "start": 50.18,
+          "end": 50.4
+        },
+        {
+          "word": "think,",
+          "start": 50.4,
+          "end": 50.74
+        }
+      ]
+    },
+    {
+      "start": 51.0,
+      "end": 51.62,
+      "text": "what they want,",
+      "words": [
+        {
+          "word": "what",
+          "start": 51.0,
+          "end": 51.12
+        },
+        {
+          "word": "they",
+          "start": 51.12,
+          "end": 51.28
+        },
+        {
+          "word": "want,",
+          "start": 51.28,
+          "end": 51.62
+        }
+      ]
+    },
+    {
+      "start": 52.0,
+      "end": 52.52,
+      "text": "and what they're",
+      "words": [
+        {
+          "word": "and",
+          "start": 52.0,
+          "end": 52.08
+        },
+        {
+          "word": "what",
+          "start": 52.08,
+          "end": 52.24
+        },
+        {
+          "word": "they're",
+          "start": 52.24,
+          "end": 52.52
+        }
+      ]
+    },
+    {
+      "start": 52.52,
+      "end": 52.86,
+      "text": "hiding.",
+      "words": [
+        {
+          "word": "hiding.",
+          "start": 52.52,
+          "end": 52.86
+        }
+      ]
+    },
+    {
+      "start": 53.74,
+      "end": 54.56,
+      "text": "Because sometimes,",
+      "words": [
+        {
+          "word": "Because",
+          "start": 53.74,
+          "end": 54.02
+        },
+        {
+          "word": "sometimes,",
+          "start": 54.02,
+          "end": 54.56
+        }
+      ]
+    },
+    {
+      "start": 54.84,
+      "end": 55.78,
+      "text": "the smartest person",
+      "words": [
+        {
+          "word": "the",
+          "start": 54.84,
+          "end": 55.0
+        },
+        {
+          "word": "smartest",
+          "start": 55.0,
+          "end": 55.42
+        },
+        {
+          "word": "person",
+          "start": 55.42,
+          "end": 55.78
+        }
+      ]
+    },
+    {
+      "start": 55.78,
+      "end": 56.52,
+      "text": "in the room",
+      "words": [
+        {
+          "word": "in",
+          "start": 55.78,
+          "end": 56.08
+        },
+        {
+          "word": "the",
+          "start": 56.08,
+          "end": 56.22
+        },
+        {
+          "word": "room",
+          "start": 56.22,
+          "end": 56.52
+        }
+      ]
+    },
+    {
+      "start": 56.52,
+      "end": 57.36,
+      "text": "isn't the one",
+      "words": [
+        {
+          "word": "isn't",
+          "start": 56.52,
+          "end": 57.08
+        },
+        {
+          "word": "the",
+          "start": 57.08,
+          "end": 57.16
+        },
+        {
+          "word": "one",
+          "start": 57.16,
+          "end": 57.36
+        }
+      ]
+    },
+    {
+      "start": 57.36,
+      "end": 58.22,
+      "text": "proving how much",
+      "words": [
+        {
+          "word": "proving",
+          "start": 57.36,
+          "end": 57.68
+        },
+        {
+          "word": "how",
+          "start": 57.68,
+          "end": 58.0
+        },
+        {
+          "word": "much",
+          "start": 58.0,
+          "end": 58.22
+        }
+      ]
+    },
+    {
+      "start": 58.22,
+      "end": 58.8,
+      "text": "they know.",
+      "words": [
+        {
+          "word": "they",
+          "start": 58.22,
+          "end": 58.48
+        },
+        {
+          "word": "know.",
+          "start": 58.48,
+          "end": 58.8
+        }
+      ]
+    },
+    {
+      "start": 59.48,
+      "end": 60.02,
+      "text": "It's the one",
+      "words": [
+        {
+          "word": "It's",
+          "start": 59.48,
+          "end": 59.72
+        },
+        {
+          "word": "the",
+          "start": 59.72,
+          "end": 59.86
+        },
+        {
+          "word": "one",
+          "start": 59.86,
+          "end": 60.02
+        }
+      ]
+    },
+    {
+      "start": 60.02,
+      "end": 61.06,
+      "text": "who knows exactly",
+      "words": [
+        {
+          "word": "who",
+          "start": 60.02,
+          "end": 60.24
+        },
+        {
+          "word": "knows",
+          "start": 60.24,
+          "end": 60.52
+        },
+        {
+          "word": "exactly",
+          "start": 60.52,
+          "end": 61.06
+        }
+      ]
+    },
+    {
+      "start": 61.06,
+      "end": 61.92,
+      "text": "how much to",
+      "words": [
+        {
+          "word": "how",
+          "start": 61.06,
+          "end": 61.48
+        },
+        {
+          "word": "much",
+          "start": 61.48,
+          "end": 61.66
+        },
+        {
+          "word": "to",
+          "start": 61.66,
+          "end": 61.92
+        }
+      ]
+    },
+    {
+      "start": 61.92,
+      "end": 62.26,
+      "text": "show.",
+      "words": [
+        {
+          "word": "show.",
+          "start": 61.92,
+          "end": 62.26
+        }
+      ]
+    }
+  ]
+}
